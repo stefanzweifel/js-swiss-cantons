@@ -3,7 +3,7 @@ name: publish
 on:
     push:
         tags:
-            - 'v*'
+            - "v*"
 
 permissions:
     id-token: write # Required for OIDC trusted publishing
@@ -19,7 +19,7 @@ jobs:
             - uses: actions/setup-node@v7.1.0
               with:
                   node-version: 24.x
-                  registry-url: 'https://registry.npmjs.org'
+                  registry-url: "https://registry.npmjs.org"
 
             # Trusted publishing (OIDC) needs npm >= 11.5.1
             - name: Update npm

@@ -43,8 +43,8 @@ const canton = getCanton('SH');
 // }
 
 canton.abbreviation; // 'SH'
-canton.names.de;     // 'Schaffhausen'
-canton.names.fr;     // 'Schaffhouse'
+canton.names.de; // 'Schaffhausen'
+canton.names.fr; // 'Schaffhouse'
 
 getCantonByAbbreviation('zh')?.names.en; // 'Zurich'
 getCantonByName('Schaffhouse')?.abbreviation; // 'SH'
@@ -64,7 +64,7 @@ actually use it.
 import { findLocalityByZipcode } from '@stefanzweifel/js-swiss-cantons/zipcodes';
 
 findLocalityByZipcode('1201'); // by string
-findLocalityByZipcode(8001);   // by number
+findLocalityByZipcode(8001); // by number
 // {
 //   zipcode: 8001,
 //   cityName: 'Zürich',
@@ -86,8 +86,8 @@ precision.
 import { findCantonByZipcode } from '@stefanzweifel/js-swiss-cantons/zipcodes/simple';
 
 findCantonByZipcode('1201'); // 'GE'
-findCantonByZipcode(8001);   // 'ZH'
-findCantonByZipcode(999);    // undefined (out of range)
+findCantonByZipcode(8001); // 'ZH'
+findCantonByZipcode(999); // undefined (out of range)
 ```
 
 ## TypeScript

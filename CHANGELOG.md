@@ -12,13 +12,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Changed (breaking)
 
 - Replaced the class-based API with plain functions. See [UPGRADING.md](./UPGRADING.md).
-  - `CantonManager` → `getCanton` / `getCantonByAbbreviation` / `getCantonByName` / `getAllCantons`.
-  - A canton is now a plain object (`{ abbreviation, names }`); `setLanguage()`/`getName()`
-    are gone — read `canton.names.<lang>` directly.
-  - `ZipcodeSearch` → `findLocalityByZipcode` (import from `@stefanzweifel/js-swiss-cantons/zipcodes`),
-    with camelCased fields (`cityName`, `communityName`).
-  - `ZipcodeSearchSimple` → `findCantonByZipcode` (import from `@stefanzweifel/js-swiss-cantons/zipcodes/simple`).
-  - Lookups now return `undefined` when nothing matches instead of throwing / returning `null`.
+    - `CantonManager` → `getCanton` / `getCantonByAbbreviation` / `getCantonByName` / `getAllCantons`.
+    - A canton is now a plain object (`{ abbreviation, names }`); `setLanguage()`/`getName()`
+      are gone — read `canton.names.<lang>` directly.
+    - `ZipcodeSearch` → `findLocalityByZipcode` (import from `@stefanzweifel/js-swiss-cantons/zipcodes`),
+      with camelCased fields (`cityName`, `communityName`).
+    - `ZipcodeSearchSimple` → `findCantonByZipcode` (import from `@stefanzweifel/js-swiss-cantons/zipcodes/simple`).
+    - Lookups now return `undefined` when nothing matches instead of throwing / returning `null`.
 - Package is now **ESM-only**, ships compiled output from `dist/`, and exposes cantons at the
   root with zipcode helpers behind the `/zipcodes` and `/zipcodes/simple` subpaths.
 
