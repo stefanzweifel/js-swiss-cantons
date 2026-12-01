@@ -1,14 +1,19 @@
 version: 2
 updates:
-- package-ecosystem: npm
-  directory: "/"
-  schedule:
-    interval: monthly
-    time: "02:00"
-  open-pull-requests-limit: 15
-- package-ecosystem: "github-actions"
-  directory: "/"
-  schedule:
-    interval: monthly
-    time: "02:00"
-  open-pull-requests-limit: 15
+    - package-ecosystem: npm
+      directory: "/"
+      schedule:
+          interval: monthly
+          time: "02:00"
+      open-pull-requests-limit: 15
+      groups:
+          production-dependencies:
+              dependency-type: production
+          development-dependencies:
+              dependency-type: development
+    - package-ecosystem: "github-actions"
+      directory: "/"
+      schedule:
+          interval: monthly
+          time: "02:00"
+      open-pull-requests-limit: 15

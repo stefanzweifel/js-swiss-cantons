@@ -8,16 +8,16 @@ This is a breaking release; update your call sites as follows.
 
 ### At a glance
 
-| v1 | v2 |
-| --- | --- |
-| `new CantonManager().getByAbbreviation('SH')` | `getCantonByAbbreviation('SH')` |
-| `new CantonManager().getByName('Schaffhausen')` | `getCantonByName('Schaffhausen')` |
-| `new CantonManager().getByAnything('SH')` | `getCanton('SH')` |
-| `canton.setLanguage('de').getName()` | `canton.names.de` |
-| `canton.getAbbreviation()` | `canton.abbreviation` |
-| `new ZipcodeSearch().findbyZipcode(8001)` | `findLocalityByZipcode(8001)` (from `/zipcodes`) |
+| v1                                              | v2                                                    |
+| ----------------------------------------------- | ----------------------------------------------------- |
+| `new CantonManager().getByAbbreviation('SH')`   | `getCantonByAbbreviation('SH')`                       |
+| `new CantonManager().getByName('Schaffhausen')` | `getCantonByName('Schaffhausen')`                     |
+| `new CantonManager().getByAnything('SH')`       | `getCanton('SH')`                                     |
+| `canton.setLanguage('de').getName()`            | `canton.names.de`                                     |
+| `canton.getAbbreviation()`                      | `canton.abbreviation`                                 |
+| `new ZipcodeSearch().findbyZipcode(8001)`       | `findLocalityByZipcode(8001)` (from `/zipcodes`)      |
 | `new ZipcodeSearchSimple().findbyZipcode(8001)` | `findCantonByZipcode(8001)` (from `/zipcodes/simple`) |
-| lookup miss → **throws `Error`** | lookup miss → **returns `undefined`** |
+| lookup miss → **throws `Error`**                | lookup miss → **returns `undefined`**                 |
 
 ### Cantons
 
@@ -93,7 +93,7 @@ After:
 ```javascript
 import { findCantonByZipcode } from '@stefanzweifel/js-swiss-cantons/zipcodes/simple';
 
-findCantonByZipcode(8001);  // 'ZH'
+findCantonByZipcode(8001); // 'ZH'
 findCantonByZipcode(99999); // undefined (was null in v1)
 ```
 
